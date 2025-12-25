@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suriya Vlogs</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JS -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById("watchBtn").addEventListener("click", function () {
+                document.getElementById("vlogs").scrollIntoView({
+                    behavior: "smooth"
+                });
+            });
+        });
+    </script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <h1 class="logo">Suriya Vlogs</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#vlogs">Vlogs</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search...">
+        <i class="fa fa-search"></i>
+    </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+    <h2>Welcome to <span>Suriya Vlogs</span></h2>
+    <p>Exploring the world with Suriya</p>
+    <button id="watchBtn">Watch Now</button>
+</section>
+
+<!-- ===== VLOGS SECTION ===== -->
+<section class="vlogs" id="vlogs">
+    <h2>Latest Vlogs</h2>
+
+    <div class="vlog-box">
+
+        <div class="card">
+            <img src="https://scontent.fpat1-2.fna.fbcdn.net/v/t39.30808-6/597199432_122192901140372456_8173907426144389410_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=127cfc&_nc_ohc=37SyOrSLGY4Q7kNvwHtT4Lj&_nc_oc=AdkixP_3JyVpoo91Cq7GJBG3ViuZUkQuBVIeljONoooKgdQ_6rOOCCt6MWvKuvzRR1M&_nc_zt=23&_nc_ht=scontent.fpat1-2.fna&_nc_gid=hFZ-bqC32Gbl2KVfw6Hoog&oh=00_AflajLh4tZQzHNNb8E5V7GzlGCeFPa9mb7OoU9TU_h6vKw&oe=6952D015">
+            <h3>College Vlogs</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://scontent.fpat1-1.fna.fbcdn.net/v/t39.30808-6/540965273_122181788192372456_6440440511735350112_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=boFwaXpfadwQ7kNvwFg_kFe&_nc_oc=Adm-8bTb0nShcXrfzKmExT0s4GUle15joEIWgo5XaSzDrGwq_mxsr0b7HqePOOVdZPw&_nc_zt=23&_nc_ht=scontent.fpat1-1.fna&_nc_gid=VrQh_Sg-N0aI2z-ZHMadxg&oh=00_AflGBEKAg5Xj9XWBq6dKOZiZehamos-Ta5L0l4giaQA_DQ&oe=6952A561">
+            <h3>Vlogs</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://scontent.fpat1-1.fna.fbcdn.net/v/t39.30808-6/504431341_122173599560372456_8119599188290895110_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=111&ccb=1-7&_nc_sid=127cfc&_nc_ohc=4xOGsb0c6tUQ7kNvwEvdPAg&_nc_oc=AdmyB-n1Y5noQRGu6nMj8a_CwOc2OMBuKHk-lisrT7kJE8V4c2SEW_cy1I1IgChKyAE&_nc_zt=23&_nc_ht=scontent.fpat1-1.fna&_nc_gid=8l85Bgtz5nTCcpcgnQDj6Q&oh=00_Afm0w2YgNNNW0CfHJifms0cit8UxIBNuWcE--PPUTp75XA&oe=6952A3DD">
+            <h3>International Vlogs</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== SOCIAL MEDIA SECTION ===== -->
+<section class="social">
+    <h2>Follow Me</h2>
+
+    <div class="social-box">
+
+        <a href="https://youtube.com/@xyztechofficial478?si=eh2E5wgV0iMk2IiU" target="_blank" class="social-card youtube">
+            <i class="fab fa-youtube"></i>
+            <h3>YouTube</h3>
+            <p>Subscribe</p>
+        </a>
+
+        <a href="https://www.instagram.com/heyy.__.suriya" target="_blank" class="social-card instagram">
+            <i class="fab fa-instagram"></i>
+            <h3>Instagram</h3>
+            <p>Follow</p>
+        </a>
+
+        <a href="https://www.facebook.com/er.shiv.shankar.suriya" target="_blank" class="social-card facebook">
+            <i class="fab fa-facebook"></i>
+            <h3>Facebook</h3>
+            <p>Follow</p>
+        </a>
+<h1>Ager aap ko vlogs dekhna hai to YOUTUBE par click kare </h1>
+    </div>
+</section>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section class="about" id="about">
+    <h2>About Suriya Vlogs</h2>
+    <p>
+        Suriya Vlogs ek entertainment aur travel based website hai
+        jahan hum apni daily life, travel aur fun moments share karte hain.
+    </p>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <p>© 2025 Suriya Vlogs | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
